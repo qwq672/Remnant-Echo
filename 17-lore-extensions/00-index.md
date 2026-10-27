@@ -37,6 +37,10 @@
 | 20 | [`20-version-development-stories.md`](./20-version-development-stories.md) | 重大版本开发过程汇编（1.9 Combat Update 争议+1.15 Buzzy Bees+1.20 Trails & Tales+1.10-1.21 完整版本时间线） | 🟢 完成 |
 | 21 | [`21-c418-music-disc-stories.md`](./21-c418-music-disc-stories.md) | C418 唱片创作背景故事（22 张原版唱片+C418/Lena Raine/Aaron Cherof 作曲家+"13→11→5"数字递减+"far/ward/otherside/Creator/Relic/Tears/Precipice"音乐密码） | 🟢 完成 |
 | 22 | [`22-minecraft-events-experiences.md`](./22-minecraft-events-experiences.md) | Minecraft 衍生活动与体验汇编（Minecraft Now 月度直播+Minecraft Blast AR+Minecraft Experience: Villager Rescue+Minecraft World 主题乐园+A Minecraft Movie 2025+11 个衍生作品完整列表） | 🟢 完成 |
+| 23 | [`23-minecraft-dungeons-deepdive.md`](./23-minecraft-dungeons-deepdive.md) | Minecraft Dungeons 系列深度考据（主游戏+The Rise of the Arch-Illager 小说+Orb of Dominance 跨 Legends/Dungeons/Echoing Void 完整故事+5 DLC+Heart of Ender 三种形态+5 个容器+Dungeons II The Rift） | 🟢 完成 |
+| 24 | [`24-story-mode-deepdive.md`](./24-story-mode-deepdive.md) | Minecraft Story Mode 深度考据（Old Builders 完整资料+Soren the Architect+PAMA+Crown Mesa+Episode 4 Far Lands 详细剧情+Order of Stone 5 成员+Wither Storm） | 🟢 完成 |
+| 25 | [`25-legends-deepdive.md`](./25-legends-deepdive.md) | Minecraft Legends 深度考据（The Great Hog+三大 Horde+三将军+三主神 Foresight/Action/Knowledge+The Seer 用 Orb of Dominance 腐化 beacon+Return of the Piglins 衍生小说） | 🟢 完成 |
+| 26 | [`26-recent-versions-full-content.md`](./26-recent-versions-full-content.md) | 近期版本完整内容汇编（1.21 Tricky Trials+1.21.4 Garden Awakens+1.21.5 Spring to Life+26.1 Tiny Takeover+26.2 Chaos Cubed+26.3 Wilderness Bound+26.4 Holiday Drop） | 🟢 完成 |
 
 ---
 
