@@ -160,7 +160,8 @@ L3: 自定义是否满足以下两个条件？
 | 28 | [`28-main-side-quest-design.md`](./28-main-side-quest-design.md) | 主线与支线划分 | 🟡 v0.1 |
 | 29 | [`29-story-outline.md`](./29-story-outline.md) | 剧情大纲（主线节点 M1~M10） | 🟡 v0.1 |
 | 30 | [`30-camera-cinematography.md`](./30-camera-cinematography.md) | 运镜与电影化叙事设计 | 🟡 v0.1 |
-| 31 | [`31-m-farewell-music-design.md`](./31-m-farewell-music-design.md) | M.'s Farewell 配乐主题设计（项目方旋律素材 + 玩家完成式终止 + 玩家声音不分男女音决策） | 🟡 v0.1 |
+| 31 | [`31-m-farewell-music-design.md`](./31-m-farewell-music-design.md) | M.'s Farewell 配乐主题设计（项目方旋律素材 + 玩家完成式终止 + 玩家声音不分男女音决策 + 合成人声方案） | 🟡 v0.2 |
+| 32 | [`32-music-style-guide.md`](./32-music-style-guide.md) | 音乐风格与乐器指南（八大风格家族 + 纪元声音人格 + 氛围/状态/进度三映射 + 乐器优先级 T0-T3） | 🟡 v0.1 |
 
 ---
 
@@ -198,3 +199,4 @@ L3: 自定义是否满足以下两个条件？
 | 2026-09-21 | v0.9 | 文档列表新增 25（design-followups-3，命令工程化 E1/E2/E3+4 个 L3 自定义叙事 NPC+L1/L2/L3 三级动画策略）；后续待补清单更新为 26~28 | 项目方 |
 | 2026-09-21 | v1.0 | 文档列表新增 26（music-scenario-catalog，配乐场景清单 33 个节点+Mermaid 总图+L1/L2/L3 实现机制+四色光谱对应表） | 项目方 |
 | 2026-12-14 | v1.1 | 文档列表补登 27~30（choice-impact-design / main-side-quest-design / story-outline / camera-cinematography，此前已创建未登记）；新增 31（m-farewell-music-design：项目方旋律素材+玩家完成式终止+玩家声音不分男女音决策+音频资产入库 assets/m-farewell/）；更新待补清单占位名说明 | 项目方 |
+| 2026-12-14 | v1.2 | 文档列表新增 32（music-style-guide：八大风格家族+纪元声音人格+氛围/状态/进度三映射+乐器优先级 T0-T3+五首 L3 风格规格+禁用清单）；31 升级 v0.2（合成人声方案） | 项目方 |
