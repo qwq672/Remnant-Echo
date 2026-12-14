@@ -156,6 +156,11 @@ L3: 自定义是否满足以下两个条件？
 | 24 | [`24-design-followups-2.md`](./24-design-followups-2.md) | 设计问答第三批：命名确认 Remnant Echo+定位扩展+主线Boss+预渲染视频否决+光影提示+粒子特效 | 🟡 v0.1 |
 | 25 | [`25-design-followups-3.md`](./25-design-followups-3.md) | 设计问答第四批：命令工程化+叙事生物变体+动画策略 | 🟡 v0.1 |
 | 26 | [`26-music-scenario-catalog.md`](./26-music-scenario-catalog.md) | 配乐场景清单：33 个场景（开篇/主世界遗迹/下界/末地/Boss战/真结局）+ Mermaid 总图 + L1/L2/L3 实现机制 | 🟡 v0.1 |
+| 27 | [`27-choice-impact-design.md`](./27-choice-impact-design.md) | 选项影响范围设计（玩家选择对叙事的影响范围） | 🟡 v0.1 |
+| 28 | [`28-main-side-quest-design.md`](./28-main-side-quest-design.md) | 主线与支线划分 | 🟡 v0.1 |
+| 29 | [`29-story-outline.md`](./29-story-outline.md) | 剧情大纲（主线节点 M1~M10） | 🟡 v0.1 |
+| 30 | [`30-camera-cinematography.md`](./30-camera-cinematography.md) | 运镜与电影化叙事设计 | 🟡 v0.1 |
+| 31 | [`31-m-farewell-music-design.md`](./31-m-farewell-music-design.md) | M.'s Farewell 配乐主题设计（项目方旋律素材 + 玩家完成式终止 + 玩家声音不分男女音决策） | 🟡 v0.1 |
 
 ---
 
@@ -165,7 +170,7 @@ L3: 自定义是否满足以下两个条件？
 - `28-fabric-loader-selection.md` — 加载器选型论证（Fabric vs NeoForge）
 - `29-community-contribution-guide.md` — 社区贡献指南（翻译 PR 流程）
 
-> **注**：原计划的 `11-localization-strategy.md` / `12-release-roadmap.md` / `13-save-compatibility.md` 已于 2026-09-18 完成，后续 `18-21` 也于同日完成，`22/23/24/25-design-followups-2/3` 于 2026-09-21 完成，`26-music-scenario-catalog.md` 于 2026-09-21 完成（作为配乐场景清单），本节列表为后续待补。
+> **注**：原计划的 `11-localization-strategy.md` / `12-release-roadmap.md` / `13-save-compatibility.md` 已于 2026-09-18 完成，后续 `18-21` 也于同日完成，`22/23/24/25/26` 于 2026-09-21 完成。**2026-12 更新**：原编号 27-29 的占位名已被实际文档占用（27-choice-impact-design / 28-main-side-quest-design / 29-story-outline / 30-camera-cinematography，2026-09-21 后陆续完成）；测试矩阵、加载器选型、社区贡献指南改用 32+ 编号，待补。
 
 ---
 
@@ -191,4 +196,5 @@ L3: 自定义是否满足以下两个条件？
 | 2026-09-21 | v0.7 | 文档列表新增 23（design-followups，重名查询+配乐重评+支线叙事建议，基于 3 次真实 web 搜索）；后续待补清单更新为 24~26 | 项目方 |
 | 2026-09-21 | v0.8 | 文档列表新增 24（design-followups-2，命名确认 Remnant Echo+定位扩展+主线Boss+预渲染视频否决+光影提示+粒子特效）；后续待补清单更新为 25~27；命名最终确认为 Remnant Echo | 项目方 |
 | 2026-09-21 | v0.9 | 文档列表新增 25（design-followups-3，命令工程化 E1/E2/E3+4 个 L3 自定义叙事 NPC+L1/L2/L3 三级动画策略）；后续待补清单更新为 26~28 | 项目方 |
-| 2026-09-21 | v1.0 | 文档列表新增 26（music-scenario-catalog，配乐场景清单 33 个节点+Mermaid 总图+L1/L2/L3 实现机制+四色光谱对应表）；后续待补清单更新为 27~29 | 项目方 |
+| 2026-09-21 | v1.0 | 文档列表新增 26（music-scenario-catalog，配乐场景清单 33 个节点+Mermaid 总图+L1/L2/L3 实现机制+四色光谱对应表） | 项目方 |
+| 2026-12-14 | v1.1 | 文档列表补登 27~30（choice-impact-design / main-side-quest-design / story-outline / camera-cinematography，此前已创建未登记）；新增 31（m-farewell-music-design：项目方旋律素材+玩家完成式终止+玩家声音不分男女音决策+音频资产入库 assets/m-farewell/）；更新待补清单占位名说明 | 项目方 |
